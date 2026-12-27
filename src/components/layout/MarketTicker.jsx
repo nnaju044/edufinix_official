@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import CurrencyPairIcon from './CurrencyPairIcon';
 
 function formatPrice(price, symbol) {
   if (price === null || price === undefined) return null;
@@ -58,6 +59,7 @@ export default function MarketTicker() {
                 key={`${item.symbol}-${idx}`}
                 className="flex items-center gap-gutter-sm shrink-0 font-mono text-mono-md pr-gutter-lg mr-gutter-lg border-r border-dark-outline-variant/40"
               >
+                <CurrencyPairIcon symbol={item.symbol} />
                 <span className="text-dark-on-surface-variant font-medium tracking-wide">
                   {item.symbol}
                 </span>
