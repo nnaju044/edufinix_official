@@ -1,0 +1,1122 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduFinix Academy — Master the Markets. Build Your Knowledge.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#1C2454',
+        'dark-navy': '#151D46',
+        'royal-blue': '#24366C',
+        'cyan': '#269BD0',
+        'teal': '#43B9A5',
+        'white': '#FFFFFF',
+        'bullish': '#22C55E',
+        'bearish': '#EF4444',
+        'light-primary': '#050D3F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C2454',
+        'light-on-primary-container': '#DEE0FF',
+        'light-secondary': '#00658C',
+        'light-on-secondary': '#FFFFFF',
+        'light-tertiary': '#005046',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#FBF8FF',
+        'light-on-surface': '#101841',
+        'light-surface-container': '#ECECFF',
+        'light-on-surface-variant': '#46464F',
+        'light-outline': '#767680',
+        'light-outline-variant': '#C7C5D0',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'dark-primary': '#269BD0',
+        'dark-on-primary': '#001E2D',
+        'dark-primary-container': '#1C2454',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#43B9A5',
+        'dark-on-secondary': '#00201B',
+        'dark-secondary-container': '#24366C',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#67D9C4',
+        'dark-on-tertiary': '#003730',
+        'dark-background': '#151D46',
+        'dark-on-background': '#FFFFFF',
+        'dark-surface': '#151D46',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container-lowest': '#101841',
+        'dark-surface-container-low': '#1C2454',
+        'dark-surface-container': '#24366C',
+        'dark-surface-container-high': '#2B3F7D',
+        'dark-on-surface-variant': '#C7D2FE',
+        'dark-outline': '#868EBE',
+        'dark-outline-variant': '#3B4375',
+        'dark-error': '#EF4444',
+        'dark-on-error': '#1C1C1C',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '72px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'ticker-scroll': '30000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'ticker-scroll': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'ticker-scroll': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    @keyframes ticker-marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-ticker {
+      display: flex;
+      width: max-content;
+      animation: ticker-marquee 36s linear infinite;
+    }
+    .animate-ticker:hover {
+      animation-play-state: paused;
+    }
+    .perspective-grid {
+      background-image:
+        linear-gradient(to right, rgba(38, 155, 208, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(38, 155, 208, 0.08) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-ticker { animation: none; }
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-dark-navy text-white font-body antialiased selection:bg-cyan selection:text-dark-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- ===================================================================== -->
+  <!-- 1. HEADER & FINANCIAL MARKET TICKER                                   -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 w-full bg-dark-navy/85 backdrop-blur-md border-b border-dark-outline-variant/60">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+      <div class="flex items-center justify-between gap-gutter-sm lg:gap-gutter-lg py-gutter-sm sm:py-gutter-md">
+
+        <!-- Left: EduFinix Academy Logo (Placeholder Reference Lockup) -->
+        <a href="#hero" class="flex items-center gap-gutter-xs sm:gap-gutter-sm min-w-0 shrink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan rounded">
+          <svg width="32" height="32" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0 sm:w-[38px] sm:h-[38px]">
+            <rect x="1" y="1" width="36" height="36" rx="6" fill="#1C2454" stroke="#269BD0" stroke-width="1.5"></rect>
+            <path d="M11 26V15M11 15L11 11M11 26L11 29" stroke="#43B9A5" stroke-width="2" stroke-linecap="round"></path>
+            <rect x="8.5" y="15" width="5" height="9" rx="1" fill="#43B9A5"></rect>
+            <path d="M19 24V11M19 11L19 8M19 24L19 28" stroke="#269BD0" stroke-width="2" stroke-linecap="round"></path>
+            <rect x="16.5" y="12" width="5" height="11" rx="1" fill="#269BD0"></rect>
+            <path d="M27 25V16M27 16L27 12M27 25L27 29" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path>
+            <rect x="24.5" y="16" width="5" height="7" rx="1" fill="#FFFFFF"></rect>
+          </svg>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-white leading-none truncate">EduFinix Academy</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-teal tracking-wider sm:tracking-widest mt-1 truncate">LEARN | TRADE | GROW</span>
+          </div>
+        </a>
+
+        <!-- Center: Primary Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center gap-gutter-lg">
+          <a href="#hero" class="font-body text-label-lg text-white hover:text-cyan transition-colors duration-state-change">Home</a>
+          <a href="#about" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan transition-colors duration-state-change">About</a>
+          <a href="#courses" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan transition-colors duration-state-change">Courses</a>
+          <a href="#forex" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan transition-colors duration-state-change">Forex</a>
+          <a href="#crypto" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan transition-colors duration-state-change">Crypto</a>
+          <a href="#insights" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan transition-colors duration-state-change">Market Insights</a>
+          <a href="#admissions" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Right: Apply Now CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#admissions" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-xs sm:py-gutter-sm rounded bg-cyan text-dark-on-primary font-body text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+            <span data-design-text-token="label-lg">Apply Now</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded border border-dark-outline-variant bg-deep-navy/80 text-white transition-colors duration-state-change hover:border-cyan hover:text-cyan shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" hidden aria-label="Mobile Navigation" class="xl:hidden pb-gutter-md border-t border-dark-outline-variant/50 pt-gutter-md">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+          <a href="#hero" class="font-body text-label-lg text-white hover:text-cyan">Home</a>
+          <a href="#about" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan">About</a>
+          <a href="#courses" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan">Courses</a>
+          <a href="#forex" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan">Forex</a>
+          <a href="#crypto" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan">Crypto</a>
+          <a href="#insights" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan">Market Insights</a>
+          <a href="#admissions" class="font-body text-label-lg text-dark-on-surface-variant hover:text-cyan">Contact</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Horizontally Moving Financial Market Ticker (Demonstration Placeholders) -->
+    <div class="w-full bg-dark-surface-container-lowest/95 border-t border-dark-outline-variant/40 overflow-hidden">
+      <div class="max-w-7xl mx-auto flex items-center">
+        <div class="shrink-0 z-10 bg-deep-navy border-r border-dark-outline-variant/60 px-gutter-md py-gutter-xs flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-cyan text-body-sm" aria-hidden="true">show_chart</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-cyan uppercase">Demo Feed</span>
+        </div>
+
+        <div class="overflow-hidden flex-1 py-gutter-xs" aria-label="Demonstration market ticker">
+          <div class="animate-ticker flex items-center gap-gutter-xl px-gutter-lg font-mono text-mono-md tabular-nums">
+            <!-- Set 1 -->
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">SENSEX</span>
+              <span class="text-dark-on-surface-variant">DEMO 00,000.00</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">NIFTY 50</span>
+              <span class="text-dark-on-surface-variant">DEMO 00,000.00</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">USD/INR</span>
+              <span class="text-dark-on-surface-variant">DEMO 00.0000</span>
+              <span class="inline-flex items-center text-bearish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_down</span>-0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">EUR/USD</span>
+              <span class="text-dark-on-surface-variant">DEMO 0.0000</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">GBP/USD</span>
+              <span class="text-dark-on-surface-variant">DEMO 0.0000</span>
+              <span class="inline-flex items-center text-bearish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_down</span>-0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">BTC/USD</span>
+              <span class="text-dark-on-surface-variant">DEMO 00,000.00</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <!-- Set 2 (seamless loop) -->
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">SENSEX</span>
+              <span class="text-dark-on-surface-variant">DEMO 00,000.00</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">NIFTY 50</span>
+              <span class="text-dark-on-surface-variant">DEMO 00,000.00</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">USD/INR</span>
+              <span class="text-dark-on-surface-variant">DEMO 00.0000</span>
+              <span class="inline-flex items-center text-bearish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_down</span>-0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">EUR/USD</span>
+              <span class="text-dark-on-surface-variant">DEMO 0.0000</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">GBP/USD</span>
+              <span class="text-dark-on-surface-variant">DEMO 0.0000</span>
+              <span class="inline-flex items-center text-bearish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_down</span>-0.00%</span>
+            </div>
+            <span class="text-dark-outline-variant" aria-hidden="true">|</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span class="text-white">BTC/USD</span>
+              <span class="text-dark-on-surface-variant">DEMO 00,000.00</span>
+              <span class="inline-flex items-center text-bullish"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_drop_up</span>+0.00%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION — SIGNATURE 3D EXPERIENCE                             -->
+    <!-- ===================================================================== -->
+    <section id="hero" data-scroll-scene="candlestick-3d" data-scroll-direction="neutral" class="relative min-h-[1024px] flex items-center overflow-hidden bg-dark-navy border-b border-dark-outline-variant/50" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Background 3D Candlestick Chart Visual + Perspective Grid + Atmospheric Scrim -->
+      <div class="absolute inset-0 z-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGvtZotBj1WEoKevhW_iDEX62IDI9cKWAoKliETZT0_POhPAzoY_OnF-C25vHoeOf9_Yxzlh76UlOQOhhrAt3Sqkns4pUzk9LDhfbHdtDE3eAsRREXeiBOOYkIwmdAwIFc_0NIgaei7J8N-rqk1exivufRNk3je1LMl3fLQF9d5-HUYTyfof_AuJrHn46rgsbfeiVWz70Gcbri8vtgh9oSmG3GnYUroKXKXzk9tc4Hh2l0Jm-mH_USEJk78w4" alt="Realistic 3D forex candlestick chart with perspective depth in deep navy and cyan lighting" class="w-full h-full object-cover object-center opacity-85">
+        <div class="absolute inset-0 perspective-grid opacity-60"></div>
+        <!-- Left-to-right atmospheric scrim for editorial readability -->
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-navy via-dark-navy/85 to-dark-navy/25"></div>
+        <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-dark-navy to-transparent"></div>
+      </div>
+
+      <!-- Three.js / GSAP Future Mount Container -->
+      <div id="threejs-candlestick-mount" aria-hidden="true" class="absolute inset-0 z-0 pointer-events-none"></div>
+
+      <!-- Foreground Content -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md lg:px-page-margin py-section-sm lg:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+            <!-- Small market-themed indicator showing the learning experience -->
+            <div class="inline-flex items-center gap-gutter-md self-start px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-deep-navy/75 backdrop-blur-md">
+              <div class="flex items-end gap-gutter-xs h-4" aria-hidden="true">
+                <span class="w-1 h-2 bg-bearish rounded-none"></span>
+                <span class="w-1 h-4 bg-bullish rounded-none"></span>
+                <span class="w-1 h-3 bg-cyan rounded-none"></span>
+                <span class="w-1 h-4 bg-teal rounded-none"></span>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-teal tracking-wider uppercase">
+                LEARN | TRADE | GROW
+              </span>
+              <span class="text-dark-outline-variant" aria-hidden="true">•</span>
+              <span id="scroll-candle-indicator" data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface-variant">
+                Scroll-Reactive 3D Canvas Ready
+              </span>
+            </div>
+
+            <!-- Headline -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-headline text-display-xl-mobile lg:text-display-xl text-white text-balance">
+              Master the Markets. Build Your Knowledge.
+            </h1>
+
+            <!-- Supporting Text -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              Learn financial markets through structured education, practical training and disciplined market understanding.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#courses" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-cyan text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                <span data-design-text-token="label-lg">Explore Courses</span>
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#admissions" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded border border-dark-outline bg-royal-blue/55 backdrop-blur-md text-white font-body text-label-lg transition-colors duration-state-change ease-state-change hover:border-cyan hover:bg-royal-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                <span data-design-text-token="label-lg">Talk to an Advisor</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Glassmorphic 3D Scroll-Behavior Spec HUD -->
+          <div class="lg:col-span-5 hidden lg:flex justify-end">
+            <div class="w-full max-w-sm rounded-md border border-dark-outline-variant bg-dark-surface-container-lowest/95 backdrop-blur-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-dark-outline-variant/60 pb-gutter-sm">
+                <span class="font-mono text-mono-md text-white uppercase">3D Market Environment</span>
+                <span class="font-mono text-mono-md text-dark-on-surface-variant">FX · Perspective</span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-sm text-dark-on-surface-variant">Scroll Down Behavior</span>
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-bearish text-dark-on-error font-mono text-mono-md">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">south</span>
+                    Bearish Red
+                  </span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-sm text-dark-on-surface-variant">Scroll Up Behavior</span>
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-dark-secondary text-dark-on-secondary font-mono text-mono-md">
+                    <span class="material-symbols-outlined text-body-sm" aria-hidden="true">north</span>
+                    Bullish Green
+                  </span>
+                </div>
+              </div>
+              <div class="pt-gutter-xs border-t border-dark-outline-variant/60 flex items-center justify-between">
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Environment</span>
+                <span class="font-mono text-mono-md text-teal">Institutional Grid</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. ABOUT EDUFINIX                                                     -->
+    <!-- ===================================================================== -->
+    <section id="about" class="bg-deep-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-teal">About EduFinix</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+              Financial Education Built on Structure, Not Speculation.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+              EduFinix Academy is a dedicated financial education institution focused on helping learners understand how global currency, digital asset, and capital markets function from the ground up.
+            </p>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Rather than promoting shortcuts or unverified promises, our curriculum emphasizes analytical clarity, market structure, and disciplined risk frameworks—guided by our core philosophy: <strong class="text-white font-semibold">LEARN | TRADE | GROW</strong>.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant/60">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-cyan">Learn</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Foundational market mechanics and terminology.</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-teal">Trade</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Practical chart reading and execution frameworks.</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-white">Grow</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Long-term analytical consistency and discipline.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. COURSES                                                            -->
+    <!-- ===================================================================== -->
+    <section id="courses" class="bg-dark-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cyan">Curriculum</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+              Focused Programs for Modern Financial Markets
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty">
+            Each program focuses on structured market comprehension, analytical tools, and risk discipline.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Course 1: Forex Trading Education -->
+          <!-- COMPONENT: card-action -->
+          <article id="forex" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-dark-outline-variant bg-deep-navy/80 backdrop-blur-md overflow-hidden">
+            <div class="flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden border-b border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHa_Xacy9dDWF7UP7CuqJPdAULmHASJMRxvTlUJQo3rN-2tPxnTW9FeZuOgnVwGIHInsw7_Kie3W6SAgiWkKeHk8xvEKLPUfGe7dXeCL7mdHhZ1XHt3RWjzbd2GObWtblhWqXgNOg_wwjFE5l48HEOh-DnSQyk_Pmw95HGJ-xdlAWd8OAckNbNRKuyrk2ob49_LhCIULnJUmZnYfrlSUZFwj_JU10zM68GlYToGDyKVHYTOGvSGA" alt="Professional forex trading workstation displaying currency candlestick charts" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white">Forex Trading Education</h3>
+                </header>
+                <div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    Explore foreign exchange market structure, major and cross currency pairs, macroeconomic drivers, and disciplined risk frameworks.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant/60 bg-royal-blue/25">
+              <a href="#admissions" class="course-select-link inline-flex items-center gap-gutter-xs font-body text-label-lg text-cyan hover:text-teal transition-colors duration-state-change" data-course="Forex Trading Education">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Course 2: Cryptocurrency Education -->
+          <!-- COMPONENT: card-action -->
+          <article id="crypto" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-dark-outline-variant bg-deep-navy/80 backdrop-blur-md overflow-hidden">
+            <div class="flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden border-b border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmlDEVBENcZ-jo-iGiwaX9r8jB9ngW7VdM7kEo16g-ENLQVDNl1RZX0lreiQx2qcc3_5id8zPnZlLZ7hO8GRtsbseqLEX29g0xSbEPNOn7zAmHl91LCNKs_wrY2CUUv6jEdVaF_MozbyioEp2nZf64d-C7jR6OyCK8gtOilYf7RBfQwbru8_0dahGr7Q9EWEbj3GdlxtMk6loCKG7vH2CwvQp05Xr0fkMItygnhL6_3SjKZEpxCIQ" alt="3D visualization of digital asset market depth and blockchain structure" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white">Cryptocurrency Education</h3>
+                </header>
+                <div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    Understand digital asset ecosystems, spot and order-book mechanics, volatility management, and security-first custody principles.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant/60 bg-royal-blue/25">
+              <a href="#admissions" class="course-select-link inline-flex items-center gap-gutter-xs font-body text-label-lg text-cyan hover:text-teal transition-colors duration-state-change" data-course="Cryptocurrency Education">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Course 3: Financial Market Fundamentals -->
+          <!-- COMPONENT: card-action -->
+          <article id="fundamentals" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-md border border-dark-outline-variant bg-deep-navy/80 backdrop-blur-md overflow-hidden">
+            <div class="flex flex-col">
+              <div class="aspect-[4/3] w-full overflow-hidden border-b border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3DZxSyawfdGFbbgkqL28JlaZqQSdi7op7K5k33d1i3IB0Ot4yMlJZntCmwk6lGBVVkJnzyi3oxJS6kzouD8C-jCeco7IaJF9pRy26HIXMJoK0gcxt0GGDrXP9d7fxe8jE9aCTSmkBKVzdNpTh9s4oUeMy3BdPzgeSFg11VwXDrBpt5o_0s92bgNac4rHmVYMII-41SL8gwxGVcoQq44WvFx2rfATdtaGyykQlarGbW3LvBlmRaqf1_yz7sGY" alt="Financial research study with structured market notebooks and analytical charts" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white">Financial Market Fundamentals</h3>
+                </header>
+                <div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    Build a solid foundation in asset classes, price discovery, candlestick interpretation, and structured market analysis.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-dark-outline-variant/60 bg-royal-blue/25">
+              <a href="#admissions" class="course-select-link inline-flex items-center gap-gutter-xs font-body text-label-lg text-cyan hover:text-teal transition-colors duration-state-change" data-course="Financial Market Fundamentals">
+                <span data-design-text-token="label-lg">Learn More</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. LEARNING JOURNEY                                                   -->
+    <!-- ===================================================================== -->
+    <section id="journey" class="bg-deep-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-teal">Methodology</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+            A Connected Progression Toward Market Discipline
+          </h2>
+        </div>
+
+        <div class="relative">
+          <!-- Horizontal Connector Line on Desktop -->
+          <div class="hidden lg:block absolute top-10 left-12 right-12 h-px bg-dark-outline-variant z-0" aria-hidden="true"></div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg relative z-10 items-stretch">
+            <!-- Stage 1: Learn -->
+            <div class="h-full flex flex-col gap-gutter-md rounded-md border border-dark-outline-variant bg-royal-blue/40 backdrop-blur-md p-gutter-lg">
+              <div class="w-12 h-12 rounded bg-dark-navy border border-cyan flex items-center justify-center text-cyan">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu_book</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-white">Learn</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Absorb core market concepts, instrument mechanics, and structured analytical terminology step by step.
+              </p>
+            </div>
+
+            <!-- Stage 2: Understand -->
+            <div class="h-full flex flex-col gap-gutter-md rounded-md border border-dark-outline-variant bg-royal-blue/40 backdrop-blur-md p-gutter-lg">
+              <div class="w-12 h-12 rounded bg-dark-navy border border-cyan flex items-center justify-center text-cyan">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">psychology</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-white">Understand</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Connect macroeconomic catalysts, liquidity sessions, and price structure into a coherent worldview.
+              </p>
+            </div>
+
+            <!-- Stage 3: Practice -->
+            <div class="h-full flex flex-col gap-gutter-md rounded-md border border-dark-outline-variant bg-royal-blue/40 backdrop-blur-md p-gutter-lg">
+              <div class="w-12 h-12 rounded bg-dark-navy border border-teal flex items-center justify-center text-teal">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">candlestick_chart</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-white">Practice</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Apply chart reading, scenario evaluation, and journaling in guided educational workshops.
+              </p>
+            </div>
+
+            <!-- Stage 4: Develop Discipline -->
+            <div class="h-full flex flex-col gap-gutter-md rounded-md border border-dark-outline-variant bg-royal-blue/40 backdrop-blur-md p-gutter-lg">
+              <div class="w-12 h-12 rounded bg-dark-navy border border-teal flex items-center justify-center text-teal">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-white">Develop Discipline</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Reinforce rule-based decision-making, position sizing awareness, and emotional composure.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. WHY EDUFINIX                                                       -->
+    <!-- ===================================================================== -->
+    <section id="why-edufinix" class="bg-dark-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cyan">Why EduFinix</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+              Institutional Rigor for Independent Learners
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Every element of the EduFinix Academy experience is built around clarity, practical application, and ongoing guidance.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+            <div class="h-full rounded-md border border-dark-outline-variant bg-deep-navy/70 backdrop-blur-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-cyan text-headline-md" aria-hidden="true">account_tree</span>
+              <h3 class="font-body text-title-lg text-white">Structured Learning</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Sequenced modules that progress logically from foundational concepts to multi-timeframe market analysis.
+              </p>
+            </div>
+
+            <div class="h-full rounded-md border border-dark-outline-variant bg-deep-navy/70 backdrop-blur-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-teal text-headline-md" aria-hidden="true">monitoring</span>
+              <h3 class="font-body text-title-lg text-white">Practical Market Knowledge</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Real-world chart interpretation, session dynamics, and risk-control habits grounded in actual market behavior.
+              </p>
+            </div>
+
+            <div class="h-full rounded-md border border-dark-outline-variant bg-deep-navy/70 backdrop-blur-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-cyan text-headline-md" aria-hidden="true">co_present</span>
+              <h3 class="font-body text-title-lg text-white">Mentorship</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Direct guidance from experienced educators who review analytical reasoning and help refine study habits.
+              </p>
+            </div>
+
+            <div class="h-full rounded-md border border-dark-outline-variant bg-deep-navy/70 backdrop-blur-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-teal text-headline-md" aria-hidden="true">support_agent</span>
+              <h3 class="font-body text-title-lg text-white">Learning Support</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Dedicated Q&amp;A sessions, curated reading materials, and flexible online or offline study pathways.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. MARKET INSIGHTS                                                    -->
+    <!-- ===================================================================== -->
+    <section id="insights" class="bg-deep-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-teal">Editorial</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+              Market Insights &amp; Research Notes
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty">
+            Educational briefings exploring market structure, macroeconomics, and risk discipline.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Article 1 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#admissions" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col justify-between rounded-md border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md overflow-hidden transition-colors duration-state-change hover:border-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+            <div>
+              <div class="aspect-video w-full overflow-hidden border-b border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXyQCa11dePe7WeRtwurTsr3GJGinpbg6eTgBMGPf_Lcwlrbh5O9KRJCmwFMIWAec3-Ms4XzK6CEgmrq9TDWics2fl58axqtLJ4t8L32wYfOxCEJbVXRa_Vz_1YI0xPrcX8eBrHvpJc35p57aQlRsG5urcrrX8MwjDYuq7JW7b1dvZfT8cqx-rG06cn5FthpbBy5NCzEx04pNJLoHRHA9i6w_JIePcAC6RQaE1ZCq7T_ON1pVKCSM" alt="Modern financial district skyline at twilight" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider text-teal">Macroeconomics</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white group-hover:text-cyan transition-colors duration-state-change">
+                    How Central Bank Rate Decisions Shape Currency Flows
+                  </h3>
+                </header>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg flex items-center gap-gutter-xs font-body text-label-lg text-cyan">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Article 2 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#admissions" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col justify-between rounded-md border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md overflow-hidden transition-colors duration-state-change hover:border-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+            <div>
+              <div class="aspect-video w-full overflow-hidden border-b border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl-x3bsqMZKkpOIJ74WVNO2R3V_KiThQDIgZxchGNF3IknL5nxfrc83JBy83s3Fl4owUndHsq7gWkOJFbcKf_kplh6yQvf59syPkWL-eHpjhk9uOokmKIvR5cyJBgnUm1MIA6LFhZHgUBGYzgGiiG2hLRPW-059PcQY37zAYKxZ7HBw-oscwqHAZWQVOycZNWVOiYphTmw-D7qUhp0N8EUKXADxwrNAZwJfl3ylp1qMpvPE_SM5g" alt="3D geometric equilibrium sculpture representing risk management" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider text-cyan">Risk Management</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white group-hover:text-cyan transition-colors duration-state-change">
+                    Position Sizing Principles for Volatile Market Sessions
+                  </h3>
+                </header>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg flex items-center gap-gutter-xs font-body text-label-lg text-cyan">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+
+          <!-- Article 3 -->
+          <!-- COMPONENT: card-interactive -->
+          <a href="#admissions" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group flex flex-col justify-between rounded-md border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md overflow-hidden transition-colors duration-state-change hover:border-cyan focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+            <div>
+              <div class="aspect-video w-full overflow-hidden border-b border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCekD4oR8ciDv_YH89Ssr_y70uR2rrfVzv-vQIdECKWNQEd3d4ZW0IVvb1iQ2xAk5AfX2TTDGseSRaUztcbsUxOkV7Mv-EEXLLnS97OO6mgVBW7iAE-rm3NYHXmLGLMz6T9bN8qSTF4_kfAFv-oZ-nvNjEO5mbBccKIXP7_rbOshhl9_h_wSMd9ByNqjuTeljdWmpBYevNfmo38a39NXIqehqkAXokec27BvrpptGGxKFEYW-vTPSO_nm8v" alt="Dark-mode trading monitor showing clean candlestick price structure" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider text-teal">Market Structure</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-white group-hover:text-cyan transition-colors duration-state-change">
+                    Reading Candlestick Wicks and Session Liquidity Zones
+                  </h3>
+                </header>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg flex items-center gap-gutter-xs font-body text-label-lg text-cyan">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. TESTIMONIALS (AUTHENTIC PLACEHOLDERS)                              -->
+    <!-- ===================================================================== -->
+    <section id="testimonials" class="bg-dark-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cyan">Learner Voices</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+            Student Perspectives
+          </h2>
+          <p class="font-body text-body-sm text-dark-on-surface-variant">
+            Placeholder testimonial slots ready for verified learner feedback.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <blockquote class="h-full flex flex-col justify-between rounded-md border border-dark-outline-variant bg-royal-blue/35 backdrop-blur-md p-gutter-lg gap-gutter-lg">
+            <p class="font-body text-body-md text-white text-pretty">
+              “[Placeholder testimonial: The structured progression from market fundamentals to chart analysis gave me a clear framework for studying currency sessions.]”
+            </p>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant/60 flex items-center justify-between">
+              <div>
+                <div class="font-body text-label-lg text-white">Learner Placeholder A</div>
+                <div class="font-body text-body-sm text-dark-on-surface-variant">Forex Trading Education</div>
+              </div>
+              <span class="font-mono text-mono-md text-teal">Placeholder</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="h-full flex flex-col justify-between rounded-md border border-dark-outline-variant bg-royal-blue/35 backdrop-blur-md p-gutter-lg gap-gutter-lg">
+            <p class="font-body text-body-md text-white text-pretty">
+              “[Placeholder testimonial: Mentorship sessions focused on risk discipline and journaling rather than hype, which completely changed how I approach market research.]”
+            </p>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant/60 flex items-center justify-between">
+              <div>
+                <div class="font-body text-label-lg text-white">Learner Placeholder B</div>
+                <div class="font-body text-body-sm text-dark-on-surface-variant">Cryptocurrency Education</div>
+              </div>
+              <span class="font-mono text-mono-md text-teal">Placeholder</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="h-full flex flex-col justify-between rounded-md border border-dark-outline-variant bg-royal-blue/35 backdrop-blur-md p-gutter-lg gap-gutter-lg">
+            <p class="font-body text-body-md text-white text-pretty">
+              “[Placeholder testimonial: Having both online and offline support made it straightforward to balance structured lessons with my daily schedule.]”
+            </p>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant/60 flex items-center justify-between">
+              <div>
+                <div class="font-body text-label-lg text-white">Learner Placeholder C</div>
+                <div class="font-body text-body-sm text-dark-on-surface-variant">Financial Market Fundamentals</div>
+              </div>
+              <span class="font-mono text-mono-md text-teal">Placeholder</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 9. FAQ (ACCORDION INTERFACE)                                          -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="bg-deep-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-teal">FAQ</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+              Frequently Asked Questions
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Clear answers regarding our educational philosophy, learning modes, and admissions process.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8">
+            <!-- COMPONENT: accordion-group -->
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+              <details name="faq-group" open class="group rounded border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none font-body text-title-lg text-white hover:text-cyan transition-colors duration-state-change">
+                  <span data-design-text-token="title-lg">Who are EduFinix Academy programs designed for?</span>
+                  <span class="material-symbols-outlined text-cyan transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-dark-outline-variant/60">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                    Our courses are structured for both beginners building foundational financial literacy and learners seeking disciplined frameworks for forex and digital asset analysis.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group rounded border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none font-body text-title-lg text-white hover:text-cyan transition-colors duration-state-change">
+                  <span data-design-text-token="title-lg">Are classes available both online and offline?</span>
+                  <span class="material-symbols-outlined text-cyan transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-dark-outline-variant/60">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                    Yes. When submitting an admission enquiry below, you can select your preference for either Online or Offline learning, and an advisor will share upcoming cohort options.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group rounded border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none font-body text-title-lg text-white hover:text-cyan transition-colors duration-state-change">
+                  <span data-design-text-token="title-lg">Does EduFinix Academy offer financial advice or guaranteed returns?</span>
+                  <span class="material-symbols-outlined text-cyan transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-dark-outline-variant/60">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                    No. EduFinix Academy is strictly an educational institution. We teach market mechanics, technical analysis, and risk management principles without making investment recommendations or promising outcomes.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group rounded border border-dark-outline-variant bg-dark-navy/75 backdrop-blur-md">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer list-none font-body text-title-lg text-white hover:text-cyan transition-colors duration-state-change">
+                  <span data-design-text-token="title-lg">How do I speak with an admissions advisor before enrolling?</span>
+                  <span class="material-symbols-outlined text-cyan transition-transform duration-surface-enter group-open:rotate-180" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs border-t border-dark-outline-variant/60">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+                    Complete the admission enquiry form with your preferred course and contact details. An advisor will walk you through the curriculum structure and help you choose the right starting point.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 10. CONTACT AND ADMISSIONS                                            -->
+    <!-- ===================================================================== -->
+    <section id="admissions" class="bg-dark-navy py-section-sm lg:py-section-lg border-b border-dark-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-widest text-cyan">Admissions</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-white text-balance">
+              Begin Your Market Education
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+              Submit an admission enquiry to receive curriculum details and speak with an academic advisor about online or offline study options.
+            </p>
+            <div class="pt-gutter-md border-t border-dark-outline-variant/60 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm text-dark-on-surface-variant font-body text-body-sm">
+                <span class="material-symbols-outlined text-teal text-body-lg" aria-hidden="true">mail</span>
+                <span>admissions@edufinix-placeholder.edu</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm text-dark-on-surface-variant font-body text-body-sm">
+                <span class="material-symbols-outlined text-teal text-body-lg" aria-hidden="true">call</span>
+                <span>+1 (000) 000-0000 (Placeholder)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="enquiry-form" class="rounded-md border border-dark-outline-variant bg-deep-navy/85 backdrop-blur-md p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                <!-- Full name -->
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-white">Full name</span>
+                  <input type="text" name="fullName" required placeholder="Enter your full name" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-white placeholder:text-dark-outline focus:border-cyan focus:outline-none focus:ring-1 focus:ring-cyan">
+                </label>
+
+                <!-- Phone number -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-white">Phone number</span>
+                  <input type="tel" name="phone" inputmode="tel" required placeholder="+1 (000) 000-0000" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-white placeholder:text-dark-outline focus:border-cyan focus:outline-none focus:ring-1 focus:ring-cyan">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+                <!-- Email -->
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-white">Email</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-dark-outline text-body-lg pointer-events-none">mail</span>
+                    <input type="email" name="email" inputmode="email" required placeholder="name@domain.com" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-white placeholder:text-dark-outline focus:border-cyan focus:outline-none focus:ring-1 focus:ring-cyan">
+                  </div>
+                </label>
+
+                <!-- Interested course -->
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-white">Interested course</span>
+                  <select id="course-select" name="course" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-white focus:border-cyan focus:outline-none focus:ring-1 focus:ring-cyan">
+                    <option value="Forex Trading Education">Forex Trading Education</option>
+                    <option value="Cryptocurrency Education">Cryptocurrency Education</option>
+                    <option value="Financial Market Fundamentals">Financial Market Fundamentals</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Online / Offline preference -->
+              <fieldset class="flex flex-col gap-gutter-sm">
+                <legend class="font-body text-label-lg text-white mb-gutter-xs">Online / Offline preference</legend>
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <label class="flex items-center gap-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container-lowest px-gutter-md py-gutter-sm cursor-pointer hover:border-cyan">
+                    <input type="radio" name="mode" value="Online" checked class="text-cyan bg-dark-navy border-dark-outline focus:ring-cyan">
+                    <span class="font-body text-body-md text-white">Online</span>
+                  </label>
+                  <label class="flex items-center gap-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container-lowest px-gutter-md py-gutter-sm cursor-pointer hover:border-cyan">
+                    <input type="radio" name="mode" value="Offline" class="text-cyan bg-dark-navy border-dark-outline focus:ring-cyan">
+                    <span class="font-body text-body-md text-white">Offline</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-sm">
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-cyan text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan">
+                  <span data-design-text-token="label-lg">Submit Enquiry</span>
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+                <span id="enquiry-status" role="status" class="font-body text-body-sm text-teal" hidden>
+                  Enquiry recorded (demonstration). An advisor will follow up.
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 11. FOOTER                                                            -->
+  <!-- ===================================================================== -->
+  <footer class="bg-dark-surface-container-lowest text-dark-on-surface-variant py-section-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-dark-outline-variant/50">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="32" height="32" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+              <rect x="1" y="1" width="36" height="36" rx="6" fill="#1C2454" stroke="#269BD0" stroke-width="1.5"></rect>
+              <rect x="8.5" y="15" width="5" height="9" rx="1" fill="#43B9A5"></rect>
+              <rect x="16.5" y="12" width="5" height="11" rx="1" fill="#269BD0"></rect>
+              <rect x="24.5" y="16" width="5" height="7" rx="1" fill="#FFFFFF"></rect>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-white leading-none">EduFinix Academy</span>
+              <span class="font-body text-label-sm text-teal tracking-widest mt-1">LEARN | TRADE | GROW</span>
+            </div>
+          </div>
+          <p class="font-body text-body-sm text-dark-on-surface-variant max-w-sm text-pretty">
+            Structured financial market education focused on analytical clarity, practical understanding, and risk discipline.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-lg text-white">Navigation</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm">
+            <li><a href="#hero" class="hover:text-cyan transition-colors duration-state-change">Home</a></li>
+            <li><a href="#about" class="hover:text-cyan transition-colors duration-state-change">About</a></li>
+            <li><a href="#courses" class="hover:text-cyan transition-colors duration-state-change">Courses</a></li>
+            <li><a href="#forex" class="hover:text-cyan transition-colors duration-state-change">Forex</a></li>
+            <li><a href="#crypto" class="hover:text-cyan transition-colors duration-state-change">Crypto</a></li>
+            <li><a href="#insights" class="hover:text-cyan transition-colors duration-state-change">Market Insights</a></li>
+            <li><a href="#admissions" class="hover:text-cyan transition-colors duration-state-change">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information Placeholders -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-lg text-white">Contact (Placeholders)</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm">
+            <li>admissions@edufinix-placeholder.edu</li>
+            <li>+1 (000) 000-0000</li>
+            <li>Financial District Campus, Suite 400 (Placeholder)</li>
+          </ul>
+        </div>
+
+        <!-- Social Links -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-body text-label-lg text-white">Connect</h3>
+          <div class="flex items-center gap-gutter-md">
+            <a href="#admissions" aria-label="LinkedIn" class="w-9 h-9 rounded border border-dark-outline-variant flex items-center justify-center text-white hover:border-cyan hover:text-cyan transition-colors duration-state-change">
+              <span class="font-mono text-mono-md">in</span>
+            </a>
+            <a href="#admissions" aria-label="X" class="w-9 h-9 rounded border border-dark-outline-variant flex items-center justify-center text-white hover:border-cyan hover:text-cyan transition-colors duration-state-change">
+              <span class="font-mono text-mono-md">X</span>
+            </a>
+            <a href="#admissions" aria-label="YouTube" class="w-9 h-9 rounded border border-dark-outline-variant flex items-center justify-center text-white hover:border-cyan hover:text-cyan transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">play_arrow</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md font-body text-body-sm">
+        <p>© 2026 EduFinix Academy. Educational institution — no investment advice or guaranteed outcomes.</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#admissions" class="hover:text-cyan transition-colors duration-state-change">Privacy Policy</a>
+          <a href="#admissions" class="hover:text-cyan transition-colors duration-state-change">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (mobileMenuBtn && mobileNav) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.hasAttribute('hidden');
+        if (isHidden) {
+          mobileNav.removeAttribute('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileNav.setAttribute('hidden', '');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    // Pre-select course when clicking Learn More
+    const courseSelect = document.getElementById('course-select');
+    document.querySelectorAll('.course-select-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        const courseName = link.getAttribute('data-course');
+        if (courseSelect && courseName) {
+          courseSelect.value = courseName;
+        }
+      });
+    });
+
+    // Scroll-direction indicator hook for future Three.js / GSAP 3D candlestick integration
+    let lastScrollY = window.scrollY;
+    const heroSection = document.getElementById('hero');
+    const scrollIndicator = document.getElementById('scroll-candle-indicator');
+    window.addEventListener('scroll', () => {
+      const currentY = window.scrollY;
+      if (heroSection && scrollIndicator) {
+        if (currentY > lastScrollY + 4) {
+          heroSection.setAttribute('data-scroll-direction', 'bearish');
+          scrollIndicator.textContent = 'Bearish Scroll (Red Candle Hook)';
+        } else if (currentY < lastScrollY - 4) {
+          heroSection.setAttribute('data-scroll-direction', 'bullish');
+          scrollIndicator.textContent = 'Bullish Scroll (Green Candle Hook)';
+        }
+      }
+      lastScrollY = currentY;
+    }, { passive: true });
+
+    // Enquiry form demonstration handler
+    const enquiryForm = document.getElementById('enquiry-form');
+    const enquiryStatus = document.getElementById('enquiry-status');
+    if (enquiryForm && enquiryStatus) {
+      enquiryForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        enquiryStatus.removeAttribute('hidden');
+      });
+    }
+  </script>
+
+
+</body></html>
