@@ -67,8 +67,16 @@ export default function MarketTicker() {
                   {formatPrice(item.price, item.symbol)}
                 </span>
                 {item.changePercent !== null && (
-                  <span className={isPositive ? 'text-bullish' : 'text-bearish'}>
-                    {isPositive ? '+' : ''}
+                  <span
+                    className={`inline-flex items-center gap-0.5 ${item.changePercent > 0
+                        ? 'text-bullish'
+                        : item.changePercent < 0
+                          ? 'text-bearish'
+                          : 'text-dark-on-surface-variant'
+                      }`}
+                  >
+                    {item.changePercent > 0 ? '▲' : item.changePercent < 0 ? '▼' : ''}
+                    {item.changePercent > 0 ? '+' : ''}
                     {item.changePercent.toFixed(2)}%
                   </span>
                 )}

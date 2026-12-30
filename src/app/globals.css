@@ -43,6 +43,7 @@
   0% {
     transform: translateX(0);
   }
+
   100% {
     transform: translateX(-50%);
   }
@@ -65,8 +66,41 @@
   background-size: 48px 48px;
 }
 
+@keyframes globe-float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes globe-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-globe-float {
+  animation: globe-float 6s ease-in-out infinite;
+}
+
+.animate-globe-spin {
+  animation: globe-spin 90s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .animate-ticker {
+
+  .animate-ticker,
+  .animate-globe-float,
+  .animate-globe-spin {
     animation: none;
   }
 }

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight, BarChart3, ShieldCheck } from 'lucide-react';
+import ForexGlobe from '@/components/hero/ForexGlobe';
 
 export default function HeroSection() {
   return (
@@ -8,7 +9,8 @@ export default function HeroSection() {
       className="relative min-h-[640px] lg:min-h-[720px] flex items-center bg-transparent border-b border-dark-outline-variant/40"
     >
       <div className="relative z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section-sm lg:py-section-lg w-full">
-        <div className="max-w-3xl space-y-gutter-lg">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div className="lg:col-span-7 max-w-3xl space-y-gutter-lg">
           <div data-reveal="label" className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-deep-navy/80 backdrop-blur-sm border border-dark-outline-variant/70">
             <span className="w-2 h-2 rounded-full bg-teal" aria-hidden="true" />
             <span className="font-body text-label-sm text-teal uppercase tracking-wider">
@@ -53,7 +55,12 @@ export default function HeroSection() {
             </div>
           </div>
         </div>
+
+        <div className="lg:col-span-5 flex justify-center lg:justify-end">
+          <ForexGlobe />
+        </div>
       </div>
-    </section>
+    </div>
+  </section>
   );
 }
